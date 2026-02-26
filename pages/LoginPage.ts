@@ -22,7 +22,8 @@ export class LoginPage {
   /** Perform Auth0 login inside popup / redirect flow. */
   async login() {
     const user = this.credentials["user"];
-    await this.emailTextBox().waitFor({ state: "visible" });
+    await this.page.getByRole("button", { name: "Login" }).click();
+    // await this.emailTextBox().waitFor({ state: "visible" });
     await this.emailTextBox().fill(user.email);
     const password = this.passwordTextBox();
     await password.fill(user.password);
