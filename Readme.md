@@ -81,7 +81,7 @@ Defines test scenarios with:
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/poligoresa/technicalAssessmentHaja.git
 cd interest-calculator-automation
 ```
 
@@ -153,7 +153,7 @@ The application displays a generic error message "Please fill in all fields" wit
 - Users with empty or zero values in Principal or Rate fields receive the same generic message
 - Poor user experience as users must manually check each field to identify the issue
 
-**Expected Behavior**: 
+**Expected Behaviour**: 
 - Each mandatory field should be clearly marked with an asterisk (*) or "Required" label
 - Error messages should be field-specific: "Principal amount cannot be zero or empty", "Interest rate is required", etc.
 - Visual indicators (red borders, inline error text) should appear next to the problematic field(s)
@@ -163,7 +163,7 @@ The application displays a generic error message "Please fill in all fields" wit
 
 ### 3. Field should be marked as mandatory with * sign to indicate the user
 
-**Expected Behavior**: fields should be marked as mandatory with * or any other way 
+**Expected Behaviour**: fields should be marked as mandatory with * or any other way 
 
 ## Test Scenarios
 
@@ -182,7 +182,7 @@ Additional edge case tests:
 
 1. **Page Object Model**: Separates page logic from test logic
 2. **Type Safety**: Uses TypeScript for better code quality
-3. **Reusable Utilities**: Centralized calculation and test data
+3. **Reusable Utilities**: Centralised calculation and test data
 4. **CI/CD Integration**: Automated testing on code changes
 5. **Detailed Reporting**: HTML reports with screenshots and traces
 6. **Error Handling**: Validates dialog messages and edge cases
